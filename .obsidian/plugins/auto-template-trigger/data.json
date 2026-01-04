@@ -1,0 +1,10 @@
+{
+  "folderSpecificTemplates": [
+    {
+      "folderPath": "copilot/copilot-custom-prompts",
+      "templateName": ""
+    }
+  ],
+  "disablePrompt": false,
+  "debug": false
+}
